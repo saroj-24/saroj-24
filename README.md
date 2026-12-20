@@ -71,5 +71,7 @@
 </p>
 
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=saroj-24" alt="saroj-24" />
+  <img align="center"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=saroj-24&theme=default&hide_border=true"
+    alt="GitHub Streak" />
 </p>
