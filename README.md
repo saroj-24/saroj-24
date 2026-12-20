@@ -7,8 +7,6 @@
 
 - 🌱 I’m  **Mobile App Developer**
 
-- 👯 I’m looking to collaborate on **on andriod project**
-
 - 📫 How to reach me **urcoder75@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
