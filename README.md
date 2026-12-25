@@ -5,7 +5,6 @@
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=saroj-24&label=Profile%20views&color=0e75b6&style=flat" alt="saroj-24" />
 </p>
-
 - 🌱 I'm a **Mobile App Developer**
 - 📫 How to reach me: **urcoder75@gmail.com**
 
