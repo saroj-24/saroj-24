@@ -64,11 +64,6 @@
 </p>
 
 ### GitHub Stats:
-
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=saroj-24&show_icons=true&locale=en&layout=compact" alt="saroj-24" />
-</p>
-
 <p>
   <img align="center"
     src="https://github-readme-streak-stats.herokuapp.com/?user=saroj-24&theme=default&hide_border=true"
